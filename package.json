@@ -1,0 +1,17 @@
+{
+  "name": "flight-booking-system",
+  "version": "1.0.0",
+  "description": "Domestic Flight Booking System with Search, Booking, and Inventory Management",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed/seedData.js",
+    "test": "node --test src/**/*.test.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.0",
+    "uuid": "^11.0.0"
+  }
+}

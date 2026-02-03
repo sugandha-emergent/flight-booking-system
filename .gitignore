@@ -1,0 +1,4 @@
+node_modules/
+flight_booking.db
+flight_booking.db-shm
+flight_booking.db-wal
