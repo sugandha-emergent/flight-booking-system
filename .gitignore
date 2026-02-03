@@ -1,4 +1,6 @@
-node_modules/
+__pycache__/
+*.pyc
 flight_booking.db
 flight_booking.db-shm
 flight_booking.db-wal
+.venv/

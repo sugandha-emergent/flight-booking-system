@@ -5,9 +5,9 @@ Domestic flight booking system with Search, Booking, and Flight Ingestion APIs.
 ## Setup
 
 ```bash
-npm install
-npm run seed    # Populates DB with 29 flights across 10 Indian airports
-npm start       # Server starts on http://localhost:3000
+pip install -r requirements.txt
+python seed/seed_data.py       # Populates DB with 29 flights across 10 Indian airports
+python app.py                  # Server starts on http://localhost:3000
 ```
 
 ## APIs
@@ -58,8 +58,8 @@ Content-Type: application/json
 
 ## Tech Stack
 
-- **Runtime**: Node.js + Express
-- **Database**: SQLite (better-sqlite3) with ACID transactions
+- **Runtime**: Python 3 + Flask
+- **Database**: SQLite with ACID transactions
 - **Concurrency**: Optimistic locking with version-based conflict detection
 
 ## Design Patterns
@@ -69,4 +69,4 @@ Content-Type: application/json
 - **Strategy Pattern** — Direct and Indirect search as interchangeable algorithms
 - **Optimistic Locking** — Version-based concurrency control for bookings
 - **Singleton** — Database connection management
-- **Middleware** — Validation, caching (LRU with TTL), centralized error handling
+- **Decorator Pattern** — Caching (LRU with TTL), centralized error handling
